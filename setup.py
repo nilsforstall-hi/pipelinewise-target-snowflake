@@ -23,7 +23,7 @@ setup(name="pipelinewise-target-snowflake",
       python_requires='>=3.7',
       install_requires=[
           'pipelinewise-singer-python==1.3.0',
-          'snowflake-connector-python[pandas]==3.15.0',
+          'snowflake-connector-python[pandas]==4.7.5',
           'cryptography>=3.1.0',
           'inflection==0.5.1',
           'joblib==1.4.2',
